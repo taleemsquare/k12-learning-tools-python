@@ -1,0 +1,727 @@
+{
+ "name": "TaleemSquare original reading passages",
+ "licence": "CC BY 4.0",
+ "attribution": "Content from TaleemSquare K-12 Learning Tools (https://github.com/taleemsquare/k12-learning-tools), CC BY 4.0",
+ "passages": [
+  {
+   "id": "pip-and-the-red-ball",
+   "title": "Pip and the Red Ball",
+   "genre": "fiction",
+   "grades": [
+    0,
+    1
+   ],
+   "text": "Pip is a little brown dog. Pip likes to dig. One day Pip dug a hole by the big tree. In the hole was a red ball! Pip ran to Sam with the ball. Sam threw the ball, and Pip ran fast to get it. Pip was a happy dog.",
+   "questions": [
+    {
+     "skill": "literal",
+     "prompt": "What did Pip find in the hole?",
+     "choices": [
+      "A bone",
+      "A red ball",
+      "A stick",
+      "A hat"
+     ],
+     "answer": 1,
+     "explanation": "The story says, “In the hole was a red ball!”"
+    },
+    {
+     "skill": "literal",
+     "prompt": "Where did Pip dig the hole?",
+     "choices": [
+      "By the big tree",
+      "In the house",
+      "At the park gate",
+      "Under the car"
+     ],
+     "answer": 0,
+     "explanation": "Pip “dug a hole by the big tree.”"
+    },
+    {
+     "skill": "sequence",
+     "prompt": "What happened after Pip found the ball?",
+     "choices": [
+      "Pip went to sleep",
+      "Pip dug another hole",
+      "Pip ran to Sam with the ball",
+      "Pip hid the ball"
+     ],
+     "answer": 2,
+     "explanation": "Next, “Pip ran to Sam with the ball.”"
+    },
+    {
+     "skill": "inference",
+     "prompt": "How did Pip feel at the end?",
+     "choices": [
+      "Sad",
+      "Scared",
+      "Happy",
+      "Angry"
+     ],
+     "answer": 2,
+     "explanation": "The last sentence says Pip “was a happy dog.”"
+    }
+   ]
+  },
+  {
+   "id": "seeds-need-help",
+   "title": "Seeds Need Help to Grow",
+   "genre": "nonfiction",
+   "grades": [
+    0,
+    1
+   ],
+   "text": "A seed is small, but it can grow into a big plant. A seed needs water. It needs light from the sun. It needs soil to grow in. First, a little root grows down. Then a green shoot grows up. Soon there are leaves. With care, the plant can grow flowers too.",
+   "questions": [
+    {
+     "skill": "literal",
+     "prompt": "Which of these does a seed need to grow?",
+     "choices": [
+      "Water",
+      "Sand only",
+      "Snow",
+      "Paper"
+     ],
+     "answer": 0,
+     "explanation": "The text says, “A seed needs water.”"
+    },
+    {
+     "skill": "sequence",
+     "prompt": "What grows first?",
+     "choices": [
+      "Flowers",
+      "Leaves",
+      "A root",
+      "Fruit"
+     ],
+     "answer": 2,
+     "explanation": "“First, a little root grows down.”"
+    },
+    {
+     "skill": "vocabulary",
+     "prompt": "A “shoot” in this text is…",
+     "choices": [
+      "a game",
+      "a new stem that grows up",
+      "a kind of seed",
+      "a drop of rain"
+     ],
+     "answer": 1,
+     "explanation": "“A green shoot grows up” before the leaves come, so it is the young stem."
+    },
+    {
+     "skill": "main-idea",
+     "prompt": "What is this text mostly about?",
+     "choices": [
+      "How to cook seeds",
+      "What a seed needs to grow into a plant",
+      "Why the sun is hot",
+      "Different kinds of flowers"
+     ],
+     "answer": 1,
+     "explanation": "Every sentence explains what a seed needs and how it grows."
+    }
+   ]
+  },
+  {
+   "id": "the-lost-kite",
+   "title": "The Lost Kite",
+   "genre": "fiction",
+   "grades": [
+    2,
+    3
+   ],
+   "text": "Lena held the string of her yellow kite as it climbed above the field. The wind tugged hard, and the kite danced higher and higher. Suddenly the string slipped through her fingers. Lena gasped as the kite drifted over the fence and caught in the branches of an old oak tree.\n\nHer brother Omar looked up at the tree. “We can’t climb that,” he said. “It’s too tall.” Lena thought for a moment. Then she remembered the long pole her grandfather used to pick apples. Together they carried the pole across the field. Omar held the bottom steady while Lena gently lifted the kite free. It fluttered down into her arms with only one small tear.\n\n“Grandpa’s apple pole saves the day,” Omar laughed. That evening, Lena patched the tear with tape so the kite would be ready for the next windy afternoon.",
+   "questions": [
+    {
+     "skill": "literal",
+     "prompt": "Where did the kite get stuck?",
+     "choices": [
+      "On the roof",
+      "In an oak tree",
+      "In a pond",
+      "On the fence"
+     ],
+     "answer": 1,
+     "explanation": "The kite “caught in the branches of an old oak tree.”"
+    },
+    {
+     "skill": "inference",
+     "prompt": "Why did Lena think of her grandfather’s pole?",
+     "choices": [
+      "She wanted to pick apples",
+      "It was long enough to reach the kite",
+      "Omar asked for it",
+      "It could fix the tear"
+     ],
+     "answer": 1,
+     "explanation": "The tree was too tall to climb, so they needed something long to reach the kite."
+    },
+    {
+     "skill": "vocabulary",
+     "prompt": "In the story, “fluttered” most nearly means…",
+     "choices": [
+      "crashed loudly",
+      "moved gently through the air",
+      "ripped apart",
+      "flew away fast"
+     ],
+     "answer": 1,
+     "explanation": "The kite came “down into her arms” softly, so it moved gently."
+    },
+    {
+     "skill": "sequence",
+     "prompt": "What did Lena do at the end of the day?",
+     "choices": [
+      "Bought a new kite",
+      "Climbed the tree",
+      "Patched the tear with tape",
+      "Gave the kite to Omar"
+     ],
+     "answer": 2,
+     "explanation": "“That evening, Lena patched the tear with tape.”"
+    }
+   ]
+  },
+  {
+   "id": "how-bees-help-plants",
+   "title": "How Bees Help Plants",
+   "genre": "nonfiction",
+   "grades": [
+    2,
+    3
+   ],
+   "text": "Bees are small insects, but they do a very big job. When a bee visits a flower, it drinks a sweet liquid called nectar. While it drinks, a yellow powder called pollen sticks to the tiny hairs on its body.\n\nWhen the bee flies to the next flower, some of that pollen rubs off. Moving pollen from flower to flower is called pollination. Many plants need pollination to make fruit and seeds. Apples, cherries, and pumpkins are a few of the foods that depend on insects like bees.\n\nHoneybees also take nectar back to their hive. There, they turn it into honey, which they store as food for the winter. Next time you see a bee buzzing around a garden, remember that it is helping plants grow.",
+   "questions": [
+    {
+     "skill": "vocabulary",
+     "prompt": "What is pollination?",
+     "choices": [
+      "Making honey in a hive",
+      "Moving pollen from flower to flower",
+      "Drinking water from leaves",
+      "Building a nest"
+     ],
+     "answer": 1,
+     "explanation": "The text says, “Moving pollen from flower to flower is called pollination.”"
+    },
+    {
+     "skill": "literal",
+     "prompt": "Where does pollen stick on a bee?",
+     "choices": [
+      "On its wings only",
+      "On the tiny hairs on its body",
+      "Inside its mouth",
+      "On its eyes"
+     ],
+     "answer": 1,
+     "explanation": "Pollen “sticks to the tiny hairs on its body.”"
+    },
+    {
+     "skill": "main-idea",
+     "prompt": "What is the main idea of the text?",
+     "choices": [
+      "Bees are dangerous",
+      "Bees help plants make fruit and seeds",
+      "Honey is sweet",
+      "Gardens need fences"
+     ],
+     "answer": 1,
+     "explanation": "The text explains how bees move pollen so plants can make fruit and seeds."
+    },
+    {
+     "skill": "inference",
+     "prompt": "Why do honeybees store honey?",
+     "choices": [
+      "To sell it",
+      "To feed on in winter",
+      "To attract flowers",
+      "To build the hive walls"
+     ],
+     "answer": 1,
+     "explanation": "They store it “as food for the winter.”"
+    }
+   ]
+  },
+  {
+   "id": "market-day",
+   "title": "Market Day",
+   "genre": "fiction",
+   "grades": [
+    2,
+    3
+   ],
+   "text": "Every Saturday, Ayo helped his aunt at her fruit stall in the town market. This week she gave him an important job: he would be in charge of the change box.\n\nThe first customer bought three mangoes for six dollars and paid with a ten-dollar note. Ayo counted carefully. “Seven, eight, nine, ten,” he said, placing four dollars in her hand. His aunt smiled and nodded.\n\nBy lunchtime the stall was busy. A man wanted bananas, a girl wanted oranges, and an old woman asked which melons were ripest. Ayo did not rush. He checked every sum twice before handing back any money. When the market closed, his aunt counted the box. Every coin was where it should be. “You were slow and careful,” she said, “and that is exactly what a good shopkeeper needs.”",
+   "questions": [
+    {
+     "skill": "literal",
+     "prompt": "What job did Ayo’s aunt give him?",
+     "choices": [
+      "Picking fruit",
+      "Looking after the change box",
+      "Carrying melons",
+      "Opening the stall"
+     ],
+     "answer": 1,
+     "explanation": "“He would be in charge of the change box.”"
+    },
+    {
+     "skill": "inference",
+     "prompt": "Why did Ayo say “Seven, eight, nine, ten” to the first customer?",
+     "choices": [
+      "He was counting mangoes",
+      "He was counting up from six to ten to give change",
+      "He was reading prices",
+      "He was counting customers"
+     ],
+     "answer": 1,
+     "explanation": "The mangoes cost six dollars, so he counted up from six to ten: four dollars change."
+    },
+    {
+     "skill": "literal",
+     "prompt": "How did Ayo make sure he made no mistakes?",
+     "choices": [
+      "He used a calculator",
+      "He asked the customers",
+      "He checked every sum twice",
+      "He let his aunt do it"
+     ],
+     "answer": 2,
+     "explanation": "“He checked every sum twice before handing back any money.”"
+    },
+    {
+     "skill": "main-idea",
+     "prompt": "What lesson does the story teach?",
+     "choices": [
+      "Markets are noisy",
+      "Being careful matters more than being fast",
+      "Mangoes are expensive",
+      "Saturdays are for resting"
+     ],
+     "answer": 1,
+     "explanation": "His aunt praises him for being “slow and careful.”"
+    }
+   ]
+  },
+  {
+   "id": "the-lighthouse-logbook",
+   "title": "The Lighthouse Logbook",
+   "genre": "fiction",
+   "grades": [
+    4,
+    5
+   ],
+   "text": "When Grandma Rosa retired as the keeper of the Cape Mira lighthouse, she gave Teo a gift: an old logbook with a cracked leather cover. “Every keeper wrote in it,” she said. “Weather, ships, storms. Now it’s your turn to read it.”\n\nTeo expected the pages to be boring lists. Instead, they were full of surprises. In 1952, a keeper had written about a fog so thick he could not see his own hand, so he rang the brass bell every thirty seconds for eleven hours. In 1978, a fishing boat with a broken engine had drifted toward the rocks until the beam of the light helped its crew steer to safety.\n\nThe last entry was in Grandma Rosa’s neat handwriting: “Automatic light installed today. The lamp no longer needs me, but the coast will always need someone who remembers.”\n\nTeo closed the book slowly. He understood now why his grandmother had chosen to give it to him. That night he took a pencil and, on the first empty page, began his own entry about the weather.",
+   "questions": [
+    {
+     "skill": "literal",
+     "prompt": "What did the keeper in 1952 do during the thick fog?",
+     "choices": [
+      "Left the lighthouse",
+      "Rang the bell every thirty seconds",
+      "Turned off the lamp",
+      "Sent a radio message"
+     ],
+     "answer": 1,
+     "explanation": "He “rang the brass bell every thirty seconds for eleven hours.”"
+    },
+    {
+     "skill": "inference",
+     "prompt": "Why did Teo expect the logbook to be boring at first?",
+     "choices": [
+      "He did not like his grandmother",
+      "He thought it would only be lists of weather and ships",
+      "It had no pages",
+      "It was written in another language"
+     ],
+     "answer": 1,
+     "explanation": "“Teo expected the pages to be boring lists.”"
+    },
+    {
+     "skill": "vocabulary",
+     "prompt": "In the story, an “entry” is…",
+     "choices": [
+      "a door into a building",
+      "a piece of writing added to a log",
+      "a ticket to a show",
+      "a type of ship"
+     ],
+     "answer": 1,
+     "explanation": "Keepers wrote entries in the logbook, and Teo begins “his own entry.”"
+    },
+    {
+     "skill": "inference",
+     "prompt": "What does Grandma Rosa mean by “the coast will always need someone who remembers”?",
+     "choices": [
+      "People should keep the history and stories of the lighthouse alive",
+      "The new lamp will break",
+      "Teo must become a lighthouse keeper",
+      "Ships will stop sailing"
+     ],
+     "answer": 0,
+     "explanation": "The machine runs the light, but the stories and lessons still need a person to keep them."
+    }
+   ]
+  },
+  {
+   "id": "where-rain-comes-from",
+   "title": "Where Does Rain Come From?",
+   "genre": "nonfiction",
+   "grades": [
+    4,
+    5
+   ],
+   "text": "The water you drank today may once have been part of a cloud, an ocean, or even a glacier. That is because Earth’s water moves in a never-ending loop called the water cycle.\n\nThe cycle is powered by the Sun. When sunlight warms oceans, lakes, and puddles, some of the water turns into an invisible gas called water vapour. This change is called evaporation. Plants add more vapour by releasing water through their leaves.\n\nWarm, moist air rises. As it goes higher, it cools, and the vapour turns back into tiny droplets of liquid water. This is condensation, and billions of these droplets together form clouds.\n\nInside a cloud, droplets bump into one another and join, growing heavier. When they become too heavy to stay up, they fall as precipitation: rain, snow, sleet, or hail, depending on the temperature.\n\nThe fallen water collects in rivers, lakes, oceans, and underground. Then the Sun warms it again, and the cycle continues.",
+   "questions": [
+    {
+     "skill": "vocabulary",
+     "prompt": "What is evaporation?",
+     "choices": [
+      "Water falling from clouds",
+      "Liquid water turning into water vapour",
+      "Water freezing into ice",
+      "Water soaking into soil"
+     ],
+     "answer": 1,
+     "explanation": "Warming water turns into vapour, and “this change is called evaporation.”"
+    },
+    {
+     "skill": "sequence",
+     "prompt": "Which order is correct?",
+     "choices": [
+      "Precipitation, evaporation, condensation",
+      "Evaporation, condensation, precipitation",
+      "Condensation, collection, evaporation",
+      "Collection, precipitation, condensation"
+     ],
+     "answer": 1,
+     "explanation": "Water evaporates, condenses into clouds, then falls as precipitation."
+    },
+    {
+     "skill": "literal",
+     "prompt": "What makes cloud droplets fall?",
+     "choices": [
+      "They become too heavy to stay up",
+      "The wind stops",
+      "The Sun pulls them down",
+      "They turn into vapour"
+     ],
+     "answer": 0,
+     "explanation": "“When they become too heavy to stay up, they fall as precipitation.”"
+    },
+    {
+     "skill": "author-purpose",
+     "prompt": "Why did the author write this text?",
+     "choices": [
+      "To persuade readers to save water",
+      "To explain how water moves around Earth",
+      "To tell a story about a cloud",
+      "To compare oceans and lakes"
+     ],
+     "answer": 1,
+     "explanation": "The text explains each stage of the water cycle."
+    }
+   ]
+  },
+  {
+   "id": "science-fair-surprise",
+   "title": "The Science Fair Surprise",
+   "genre": "fiction",
+   "grades": [
+    4,
+    5
+   ],
+   "text": "Priya had planned her science fair project for weeks. She wanted to show that plants grow taller with music, so she placed one bean plant beside a speaker and another in a quiet room. She watered them equally and measured them every morning.\n\nBut after two weeks, the quiet plant was taller. Priya stared at her chart in dismay. “My experiment failed,” she told her teacher, Mr. Okafor.\n\nMr. Okafor studied the chart. “Did it fail,” he asked, “or did it give you an answer you didn’t expect?” He pointed out that the quiet room had a large window, while the speaker sat in a darker corner. “Maybe light mattered more than sound.”\n\nPriya’s eyes widened. She had not kept everything else the same. On the day of the fair, she displayed her results honestly, with a new section titled “What I Would Change.” The judges spent more time at her table than at any other.",
+   "questions": [
+    {
+     "skill": "literal",
+     "prompt": "What did Priya expect to happen?",
+     "choices": [
+      "The plant with music would grow taller",
+      "Both plants would die",
+      "The quiet plant would grow taller",
+      "Neither plant would grow"
+     ],
+     "answer": 0,
+     "explanation": "She “wanted to show that plants grow taller with music.”"
+    },
+    {
+     "skill": "inference",
+     "prompt": "Why might the quiet plant have grown taller?",
+     "choices": [
+      "It got more water",
+      "It got more light from the window",
+      "It was a different kind of plant",
+      "Priya measured it wrong"
+     ],
+     "answer": 1,
+     "explanation": "Mr. Okafor notices the quiet room had a large window and the speaker was in a darker corner."
+    },
+    {
+     "skill": "vocabulary",
+     "prompt": "“In dismay” most nearly means…",
+     "choices": [
+      "with excitement",
+      "with worry and disappointment",
+      "with boredom",
+      "with anger at a friend"
+     ],
+     "answer": 1,
+     "explanation": "Priya thought her experiment had failed, so she felt disappointed and worried."
+    },
+    {
+     "skill": "main-idea",
+     "prompt": "What is the main message of the story?",
+     "choices": [
+      "Music helps plants grow",
+      "An unexpected result can still teach you something",
+      "Science fairs are difficult",
+      "Teachers always know the answer"
+     ],
+     "answer": 1,
+     "explanation": "Priya learns from her result and shares it honestly."
+    }
+   ]
+  },
+  {
+   "id": "volcanoes-windows-into-earth",
+   "title": "Volcanoes: Windows into the Earth",
+   "genre": "nonfiction",
+   "grades": [
+    6,
+    8
+   ],
+   "text": "Far beneath our feet, temperatures are high enough to melt rock. This molten rock, called magma, is less dense than the solid rock around it, so it slowly rises. When magma reaches the surface through an opening in Earth’s crust, it is called lava, and the opening is a volcano.\n\nMost volcanoes form along the edges of tectonic plates, the giant slabs that make up Earth’s outer shell. Where one plate slides beneath another, rock melts and feeds chains of volcanoes. The Pacific “Ring of Fire,” which circles the Pacific Ocean, contains a large share of the world’s active volcanoes for this reason.\n\nSome volcanoes, however, sit far from plate edges. The Hawaiian Islands formed over a hot spot, a place where unusually hot material rises from deep inside the Earth. As the Pacific Plate moved over the hot spot, it left behind a line of volcanic islands, with the youngest still active today.\n\nEruptions can be destructive, burying land in ash or lava. Yet volcanoes also build new land, and volcanic soils are often rich in nutrients. Scientists called volcanologists monitor earthquakes, gas levels, and changes in the ground to warn communities before an eruption.",
+   "questions": [
+    {
+     "skill": "vocabulary",
+     "prompt": "What is the difference between magma and lava?",
+     "choices": [
+      "Magma is cooler than lava",
+      "Magma is below the surface; lava has reached the surface",
+      "Lava is solid; magma is liquid",
+      "There is no difference"
+     ],
+     "answer": 1,
+     "explanation": "Molten rock underground is magma; when it reaches the surface it “is called lava.”"
+    },
+    {
+     "skill": "literal",
+     "prompt": "Why does the Ring of Fire have so many volcanoes?",
+     "choices": [
+      "It is very hot near the equator",
+      "Plates meet and one slides beneath another there",
+      "It is close to Hawaii",
+      "The ocean is shallow there"
+     ],
+     "answer": 1,
+     "explanation": "Volcanoes form where plates meet, and the Ring of Fire circles plate edges around the Pacific."
+    },
+    {
+     "skill": "inference",
+     "prompt": "What can you infer about the oldest Hawaiian islands?",
+     "choices": [
+      "They are the most active",
+      "They have moved farthest from the hot spot",
+      "They are still growing fastest",
+      "They formed at a plate edge"
+     ],
+     "answer": 1,
+     "explanation": "The plate moved over the hot spot, so older islands were carried away from it while the youngest is still active."
+    },
+    {
+     "skill": "author-purpose",
+     "prompt": "Why does the author include the final paragraph?",
+     "choices": [
+      "To show volcanoes are only harmful",
+      "To give a balanced view of volcanoes’ effects and how people stay safe",
+      "To tell a story about one eruption",
+      "To explain how to climb a volcano"
+     ],
+     "answer": 1,
+     "explanation": "It mentions harm, benefits, and monitoring, giving a balanced picture."
+    }
+   ]
+  },
+  {
+   "id": "the-bridge-team",
+   "title": "The Bridge Team",
+   "genre": "fiction",
+   "grades": [
+    6,
+    8
+   ],
+   "text": "The challenge sounded simple: build a bridge from 100 wooden craft sticks and glue that could hold the heaviest load. Jonah wanted a long, flat bridge because it looked impressive. Amara wanted triangles everywhere because she had read that triangles are strong. Wei said nothing and sketched in his notebook.\n\nFor two lunch breaks, Jonah and Amara argued. Their first test bridge, built Jonah’s way, sagged and snapped under four textbooks. Amara folded her arms. “Told you.”\n\nThat afternoon, Wei finally opened his notebook. He had drawn Jonah’s flat road deck supported by Amara’s triangles underneath, in a pattern he had copied from a railway bridge near his house. “It’s both your ideas,” he said quietly.\n\nThe new bridge held eleven textbooks before a single joint cracked. It did not win first place—that went to a team whose bridge held fourteen—but when their teacher asked each group what they had learned, Jonah spoke first. “The best design was the one we stopped arguing about long enough to build.”",
+   "questions": [
+    {
+     "skill": "literal",
+     "prompt": "How many textbooks did the final bridge hold?",
+     "choices": [
+      "Four",
+      "Eleven",
+      "Fourteen",
+      "One hundred"
+     ],
+     "answer": 1,
+     "explanation": "“The new bridge held eleven textbooks.”"
+    },
+    {
+     "skill": "inference",
+     "prompt": "What does Wei’s behaviour suggest about him?",
+     "choices": [
+      "He was not interested in the project",
+      "He listened and thought before sharing a plan",
+      "He wanted to work alone",
+      "He disliked his teammates"
+     ],
+     "answer": 1,
+     "explanation": "He sketched quietly and then combined both ideas into one plan."
+    },
+    {
+     "skill": "main-idea",
+     "prompt": "Which statement best expresses the theme?",
+     "choices": [
+      "Winning is all that matters",
+      "Combining ideas and cooperating leads to better results",
+      "Triangles are always the answer",
+      "Flat bridges are best"
+     ],
+     "answer": 1,
+     "explanation": "The team succeeds when Wei combines both ideas, and Jonah reflects on teamwork."
+    },
+    {
+     "skill": "vocabulary",
+     "prompt": "In the story, “sagged” most nearly means…",
+     "choices": [
+      "sank or bent downward in the middle",
+      "stood up straight",
+      "grew longer",
+      "made a loud noise"
+     ],
+     "answer": 0,
+     "explanation": "The bridge sagged before it snapped, so it bent downward under the weight."
+    }
+   ]
+  },
+  {
+   "id": "why-we-sleep",
+   "title": "Why We Sleep",
+   "genre": "nonfiction",
+   "grades": [
+    6,
+    8
+   ],
+   "text": "You spend about a third of your life asleep, and that time is far from wasted. While you sleep, your brain is busy. Researchers have found that sleep helps the brain sort and store what you learned during the day, which is one reason a good night’s rest before a test is better than staying up late to study.\n\nSleep also gives the body a chance to recover. Muscles repair, growth hormones are released, and the immune system does important work. People who regularly get too little sleep tend to find it harder to concentrate, control their mood, and fight off illness.\n\nTeenagers face a particular challenge. During adolescence, the body clock shifts so that many teens naturally feel sleepy later at night, yet school often starts early in the morning. Health organisations generally recommend that teenagers get about eight to ten hours of sleep a night, but surveys suggest many get less.\n\nSimple habits can help: keeping a regular bedtime, putting screens away before sleep, and keeping the bedroom dark and quiet. Sleep is not a luxury; it is one of the foundations of health and learning.",
+   "questions": [
+    {
+     "skill": "literal",
+     "prompt": "According to the text, how does sleep help learning?",
+     "choices": [
+      "It replaces studying",
+      "It helps the brain sort and store what was learned",
+      "It makes tests easier",
+      "It gives you more energy to read at night"
+     ],
+     "answer": 1,
+     "explanation": "Sleep “helps the brain sort and store what you learned during the day.”"
+    },
+    {
+     "skill": "inference",
+     "prompt": "Why might many teenagers get less sleep than recommended?",
+     "choices": [
+      "They do not need much sleep",
+      "Their body clocks shift later but school starts early",
+      "They sleep too much at weekends",
+      "Their muscles do not need to repair"
+     ],
+     "answer": 1,
+     "explanation": "Teens feel sleepy later, “yet school often starts early in the morning.”"
+    },
+    {
+     "skill": "author-purpose",
+     "prompt": "What is the author’s main purpose?",
+     "choices": [
+      "To entertain with a story",
+      "To explain why sleep matters and encourage good habits",
+      "To sell a sleep product",
+      "To compare animals’ sleep"
+     ],
+     "answer": 1,
+     "explanation": "The text explains benefits of sleep and ends with practical habits."
+    },
+    {
+     "skill": "vocabulary",
+     "prompt": "In the last paragraph, “luxury” means…",
+     "choices": [
+      "something necessary",
+      "something pleasant but not essential",
+      "a kind of medicine",
+      "a bedtime routine"
+     ],
+     "answer": 1,
+     "explanation": "The author says sleep is NOT a luxury but a foundation, so a luxury is something nice but not needed."
+    }
+   ]
+  },
+  {
+   "id": "letters-across-the-ocean",
+   "title": "Letters Across the Ocean",
+   "genre": "fiction",
+   "grades": [
+    6,
+    8
+   ],
+   "text": "Halima’s teacher had announced the pen-pal project with great enthusiasm, but Halima felt only dread. Writing to a stranger in another country? What would she even say?\n\nHer first letter to Freya, a girl in a small town in Norway, was three stiff sentences about the weather. Freya’s reply was four pages long. She described the winter months when the sun barely rose, the way her grandfather smoked fish in a wooden hut, and her secret ambition to design video games. At the end she asked, “What is something about your life that would surprise me?”\n\nHalima read the question many times. Then she wrote about the spice market where her uncle worked, the sound of rain on the metal roof during monsoon season, and the comic she drew in the back of her maths notebook. Her letter grew to five pages.\n\nBy the end of the year, the two girls had exchanged eleven letters and planned a comic together, with Freya inventing the levels and Halima drawing the characters. On the final day of the project, Halima’s teacher asked what she had learned. Halima thought for a moment. “That a stranger is just a friend you haven’t written to yet.”",
+   "questions": [
+    {
+     "skill": "inference",
+     "prompt": "How did Halima feel about the project at first?",
+     "choices": [
+      "Excited",
+      "Worried and reluctant",
+      "Bored but confident",
+      "Angry at her teacher"
+     ],
+     "answer": 1,
+     "explanation": "She “felt only dread,” which means fear or worry."
+    },
+    {
+     "skill": "literal",
+     "prompt": "What question in Freya’s letter changed Halima’s writing?",
+     "choices": [
+      "What is your favourite food?",
+      "What is something about your life that would surprise me?",
+      "Do you like video games?",
+      "What is the weather like?"
+     ],
+     "answer": 1,
+     "explanation": "After reading this question, Halima wrote a much longer, more personal letter."
+    },
+    {
+     "skill": "sequence",
+     "prompt": "What did the girls do by the end of the year?",
+     "choices": [
+      "Met in person",
+      "Planned a comic together",
+      "Stopped writing",
+      "Started a video game company"
+     ],
+     "answer": 1,
+     "explanation": "They “planned a comic together.”"
+    },
+    {
+     "skill": "main-idea",
+     "prompt": "What does Halima’s final sentence show?",
+     "choices": [
+      "She still dislikes strangers",
+      "Her view of strangers and friendship changed",
+      "She wants a new pen pal",
+      "She prefers drawing to writing"
+     ],
+     "answer": 1,
+     "explanation": "She now sees a stranger as a possible friend."
+    }
+   ]
+  }
+ ]
+}

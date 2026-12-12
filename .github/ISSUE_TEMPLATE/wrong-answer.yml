@@ -1,0 +1,21 @@
+name: Wrong or unclear question
+description: A question, answer or solution step is wrong, or confusing
+labels: [accuracy]
+body:
+  - type: input
+    id: qid
+    attributes:
+      label: Question ID
+      description: For example add-unlike-fractions:2:42
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What is wrong?
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: taleemsquare version

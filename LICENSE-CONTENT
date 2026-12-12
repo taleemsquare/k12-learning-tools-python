@@ -1,0 +1,31 @@
+Educational content licence
+
+The following content in this repository is licensed under the Creative Commons
+Attribution 4.0 International licence (CC BY 4.0):
+
+- the reading passages, their questions and explanations
+  (packages/english-tools/src/passages.ts)
+- the word lists, grammar items and spelling lists
+  (packages/english-tools/src/word-data.ts)
+- the curriculum topic map, grade equivalence tables and the generated dataset
+  (packages/curriculum/src and packages/curriculum/data/curriculum.json)
+- the wording of question templates and worked-solution steps in
+  packages/math-engine/src/questions
+
+Copyright (c) 2026 TaleemSquare.
+
+You are free to share and adapt this content for any purpose, including
+commercially, as long as you give appropriate credit, provide a link to the
+licence, and indicate if changes were made. Suggested credit:
+
+  "Content from TaleemSquare K-12 Learning Tools (https://github.com/taleemsquare/k12-learning-tools), CC BY 4.0"
+
+Full licence text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+Official curriculum documents (Common Core State Standards, the National
+Curriculum in England, the Australian Curriculum, provincial curricula, IB
+programmes) are NOT included or relicensed here. This project only links to
+them and refers to codes, year levels and strand names. See
+docs/curriculum-sources.md.
+
+All code in this repository is licensed under the MIT licence (see LICENSE).

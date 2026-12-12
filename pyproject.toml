@@ -1,0 +1,75 @@
+[build-system]
+requires = ["hatchling>=1.21"]
+build-backend = "hatchling.build"
+
+[project]
+name = "taleemsquare"
+dynamic = ["version"]
+description = "Free K-12 math and English learning tools: exact step-by-step calculators, printable worksheets with answer keys, a curriculum map and homeschool planner. No dependencies, no network."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT AND CC-BY-4.0"
+license-files = ["LICENSE", "LICENSE-CONTENT"]
+authors = [{ name = "TaleemSquare" }]
+keywords = [
+  "education", "k12", "math", "worksheets", "worksheet-generator", "homeschool",
+  "fractions", "algebra", "curriculum", "common-core", "teaching", "edtech",
+  "step-by-step", "reading-comprehension",
+]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Education",
+  "Intended Audience :: Developers",
+  "Intended Audience :: Science/Research",
+  "Topic :: Education",
+  "Topic :: Education :: Computer Aided Instruction (CAI)",
+  "Topic :: Scientific/Engineering :: Mathematics",
+  "Natural Language :: English",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Environment :: Console",
+  "Typing :: Typed",
+]
+dependencies = []
+
+[project.optional-dependencies]
+pdf = ["fpdf2>=2.7"]
+dev = ["pytest>=7", "ruff>=0.5", "fpdf2>=2.7", "build", "twine"]
+
+[project.scripts]
+taleemsquare = "taleemsquare.cli:main"
+
+[project.urls]
+Homepage = "https://taleemsquare.com/?utm_source=pypi&utm_medium=referral&utm_campaign=opensource_education&utm_content=project_url"
+Source = "https://github.com/taleemsquare/k12-learning-tools-python"
+Issues = "https://github.com/taleemsquare/k12-learning-tools-python/issues"
+Documentation = "https://github.com/taleemsquare/k12-learning-tools-python#readme"
+Changelog = "https://github.com/taleemsquare/k12-learning-tools-python/blob/main/CHANGELOG.md"
+
+[tool.hatch.version]
+path = "src/taleemsquare/__init__.py"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/taleemsquare"]
+
+[tool.hatch.build.targets.sdist]
+include = ["/src", "/tests", "/tools", "/README.md", "/LICENSE", "/LICENSE-CONTENT", "/CHANGELOG.md", "/CONTRIBUTING.md", "/SECURITY.md"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+target-version = "py39"
+line-length = 120
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B"]
+ignore = ["E501", "SIM108", "UP007", "UP006", "UP035", "UP045", "B905"]

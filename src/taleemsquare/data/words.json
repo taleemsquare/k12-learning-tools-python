@@ -1,0 +1,1373 @@
+{
+ "name": "TaleemSquare word lists, grammar items and spellings",
+ "licence": "CC BY 4.0",
+ "attribution": "Content from TaleemSquare K-12 Learning Tools (https://github.com/taleemsquare/k12-learning-tools), CC BY 4.0",
+ "CVC_WORDS": {
+  "a": [
+   "cat",
+   "map",
+   "bag",
+   "hat",
+   "jam",
+   "pan",
+   "rat",
+   "van",
+   "cap",
+   "fan",
+   "dad",
+   "tap"
+  ],
+  "e": [
+   "bed",
+   "pen",
+   "hen",
+   "net",
+   "web",
+   "leg",
+   "ten",
+   "jet",
+   "red",
+   "wet",
+   "beg",
+   "pet"
+  ],
+  "i": [
+   "pig",
+   "sit",
+   "bin",
+   "lip",
+   "fix",
+   "dig",
+   "pin",
+   "kit",
+   "rib",
+   "wig",
+   "hid",
+   "mix"
+  ],
+  "o": [
+   "dog",
+   "pot",
+   "log",
+   "box",
+   "hop",
+   "top",
+   "fox",
+   "mop",
+   "cot",
+   "jog",
+   "rod",
+   "dot"
+  ],
+  "u": [
+   "sun",
+   "bug",
+   "cup",
+   "hut",
+   "mud",
+   "rug",
+   "bus",
+   "nut",
+   "tub",
+   "gum",
+   "pup",
+   "jug"
+  ]
+ },
+ "DIGRAPH_WORDS": {
+  "sh": [
+   "ship",
+   "shop",
+   "shell",
+   "shed",
+   "shut",
+   "sheep",
+   "shoe",
+   "shine"
+  ],
+  "ch": [
+   "chip",
+   "chin",
+   "chop",
+   "chat",
+   "cheese",
+   "chair",
+   "check",
+   "chest"
+  ],
+  "th": [
+   "thin",
+   "thick",
+   "thumb",
+   "think",
+   "thank",
+   "three",
+   "throw",
+   "this"
+  ],
+  "wh": [
+   "when",
+   "whip",
+   "whale",
+   "wheel",
+   "whisk",
+   "white",
+   "which",
+   "while"
+  ]
+ },
+ "BLEND_WORDS": {
+  "bl": [
+   "black",
+   "block",
+   "blue",
+   "blink"
+  ],
+  "cr": [
+   "crab",
+   "crib",
+   "crop",
+   "crust"
+  ],
+  "dr": [
+   "drum",
+   "drip",
+   "drop",
+   "dress"
+  ],
+  "fl": [
+   "flag",
+   "flip",
+   "flat",
+   "flop"
+  ],
+  "gr": [
+   "grin",
+   "grab",
+   "grass",
+   "green"
+  ],
+  "sp": [
+   "spin",
+   "spot",
+   "spell",
+   "spoon"
+  ],
+  "st": [
+   "stop",
+   "step",
+   "star",
+   "stamp"
+  ],
+  "tr": [
+   "trip",
+   "trap",
+   "tree",
+   "truck"
+  ]
+ },
+ "MAGIC_E_PAIRS": [
+  [
+   "cap",
+   "cape"
+  ],
+  [
+   "tap",
+   "tape"
+  ],
+  [
+   "kit",
+   "kite"
+  ],
+  [
+   "pin",
+   "pine"
+  ],
+  [
+   "hop",
+   "hope"
+  ],
+  [
+   "not",
+   "note"
+  ],
+  [
+   "cub",
+   "cube"
+  ],
+  [
+   "tub",
+   "tube"
+  ],
+  [
+   "mad",
+   "made"
+  ],
+  [
+   "rid",
+   "ride"
+  ],
+  [
+   "cod",
+   "code"
+  ],
+  [
+   "hug",
+   "huge"
+  ]
+ ],
+ "SYNONYMS": [
+  {
+   "word": "big",
+   "match": "large",
+   "grades": [
+    1,
+    2
+   ]
+  },
+  {
+   "word": "happy",
+   "match": "glad",
+   "grades": [
+    1,
+    2
+   ]
+  },
+  {
+   "word": "fast",
+   "match": "quick",
+   "grades": [
+    1,
+    2
+   ]
+  },
+  {
+   "word": "small",
+   "match": "tiny",
+   "grades": [
+    1,
+    2
+   ]
+  },
+  {
+   "word": "begin",
+   "match": "start",
+   "grades": [
+    2,
+    3
+   ]
+  },
+  {
+   "word": "shout",
+   "match": "yell",
+   "grades": [
+    2,
+    3
+   ]
+  },
+  {
+   "word": "angry",
+   "match": "cross",
+   "grades": [
+    2,
+    3
+   ]
+  },
+  {
+   "word": "close",
+   "match": "shut",
+   "grades": [
+    2,
+    3
+   ]
+  },
+  {
+   "word": "brave",
+   "match": "courageous",
+   "grades": [
+    3,
+    5
+   ]
+  },
+  {
+   "word": "tired",
+   "match": "exhausted",
+   "grades": [
+    3,
+    5
+   ]
+  },
+  {
+   "word": "funny",
+   "match": "amusing",
+   "grades": [
+    3,
+    5
+   ]
+  },
+  {
+   "word": "ancient",
+   "match": "very old",
+   "grades": [
+    4,
+    6
+   ]
+  },
+  {
+   "word": "enormous",
+   "match": "huge",
+   "grades": [
+    3,
+    5
+   ]
+  },
+  {
+   "word": "difficult",
+   "match": "hard",
+   "grades": [
+    3,
+    5
+   ]
+  },
+  {
+   "word": "examine",
+   "match": "inspect",
+   "grades": [
+    5,
+    7
+   ]
+  },
+  {
+   "word": "reluctant",
+   "match": "unwilling",
+   "grades": [
+    6,
+    8
+   ]
+  },
+  {
+   "word": "abundant",
+   "match": "plentiful",
+   "grades": [
+    6,
+    8
+   ]
+  },
+  {
+   "word": "accurate",
+   "match": "correct",
+   "grades": [
+    5,
+    7
+   ]
+  },
+  {
+   "word": "conceal",
+   "match": "hide",
+   "grades": [
+    5,
+    7
+   ]
+  },
+  {
+   "word": "frequent",
+   "match": "common",
+   "grades": [
+    5,
+    7
+   ]
+  },
+  {
+   "word": "meticulous",
+   "match": "very careful",
+   "grades": [
+    7,
+    10
+   ]
+  },
+  {
+   "word": "candid",
+   "match": "honest",
+   "grades": [
+    7,
+    10
+   ]
+  },
+  {
+   "word": "obsolete",
+   "match": "out of date",
+   "grades": [
+    8,
+    11
+   ]
+  },
+  {
+   "word": "benevolent",
+   "match": "kind",
+   "grades": [
+    8,
+    11
+   ]
+  },
+  {
+   "word": "ambiguous",
+   "match": "unclear",
+   "grades": [
+    8,
+    12
+   ]
+  },
+  {
+   "word": "diligent",
+   "match": "hard-working",
+   "grades": [
+    7,
+    10
+   ]
+  },
+  {
+   "word": "lucid",
+   "match": "clear",
+   "grades": [
+    9,
+    12
+   ]
+  },
+  {
+   "word": "ephemeral",
+   "match": "short-lived",
+   "grades": [
+    10,
+    12
+   ]
+  }
+ ],
+ "ANTONYMS": [
+  {
+   "word": "hot",
+   "match": "cold",
+   "grades": [
+    0,
+    1
+   ]
+  },
+  {
+   "word": "up",
+   "match": "down",
+   "grades": [
+    0,
+    1
+   ]
+  },
+  {
+   "word": "open",
+   "match": "closed",
+   "grades": [
+    1,
+    2
+   ]
+  },
+  {
+   "word": "full",
+   "match": "empty",
+   "grades": [
+    1,
+    2
+   ]
+  },
+  {
+   "word": "early",
+   "match": "late",
+   "grades": [
+    1,
+    2
+   ]
+  },
+  {
+   "word": "heavy",
+   "match": "light",
+   "grades": [
+    2,
+    3
+   ]
+  },
+  {
+   "word": "rough",
+   "match": "smooth",
+   "grades": [
+    2,
+    3
+   ]
+  },
+  {
+   "word": "noisy",
+   "match": "quiet",
+   "grades": [
+    2,
+    3
+   ]
+  },
+  {
+   "word": "arrive",
+   "match": "leave",
+   "grades": [
+    3,
+    4
+   ]
+  },
+  {
+   "word": "ancient",
+   "match": "modern",
+   "grades": [
+    4,
+    6
+   ]
+  },
+  {
+   "word": "generous",
+   "match": "selfish",
+   "grades": [
+    4,
+    6
+   ]
+  },
+  {
+   "word": "increase",
+   "match": "decrease",
+   "grades": [
+    4,
+    6
+   ]
+  },
+  {
+   "word": "victory",
+   "match": "defeat",
+   "grades": [
+    5,
+    7
+   ]
+  },
+  {
+   "word": "expand",
+   "match": "shrink",
+   "grades": [
+    5,
+    7
+   ]
+  },
+  {
+   "word": "temporary",
+   "match": "permanent",
+   "grades": [
+    6,
+    8
+   ]
+  },
+  {
+   "word": "scarce",
+   "match": "plentiful",
+   "grades": [
+    6,
+    8
+   ]
+  },
+  {
+   "word": "transparent",
+   "match": "opaque",
+   "grades": [
+    7,
+    9
+   ]
+  },
+  {
+   "word": "optimistic",
+   "match": "pessimistic",
+   "grades": [
+    7,
+    10
+   ]
+  },
+  {
+   "word": "humble",
+   "match": "arrogant",
+   "grades": [
+    7,
+    10
+   ]
+  },
+  {
+   "word": "concise",
+   "match": "wordy",
+   "grades": [
+    8,
+    11
+   ]
+  },
+  {
+   "word": "frugal",
+   "match": "wasteful",
+   "grades": [
+    9,
+    12
+   ]
+  },
+  {
+   "word": "candid",
+   "match": "secretive",
+   "grades": [
+    9,
+    12
+   ]
+  }
+ ],
+ "PARTS_OF_SPEECH": [
+  {
+   "sentence": "The DOG ran across the yard.",
+   "word": "DOG",
+   "pos": "noun",
+   "grades": [
+    1,
+    3
+   ]
+  },
+  {
+   "sentence": "Mia JUMPED over the puddle.",
+   "word": "JUMPED",
+   "pos": "verb",
+   "grades": [
+    1,
+    3
+   ]
+  },
+  {
+   "sentence": "We saw a TALL giraffe at the zoo.",
+   "word": "TALL",
+   "pos": "adjective",
+   "grades": [
+    1,
+    3
+   ]
+  },
+  {
+   "sentence": "The turtle walked SLOWLY to the pond.",
+   "word": "SLOWLY",
+   "pos": "adverb",
+   "grades": [
+    2,
+    4
+   ]
+  },
+  {
+   "sentence": "My brother READS comics every night.",
+   "word": "READS",
+   "pos": "verb",
+   "grades": [
+    1,
+    3
+   ]
+  },
+  {
+   "sentence": "The SOFT blanket kept the baby warm.",
+   "word": "SOFT",
+   "pos": "adjective",
+   "grades": [
+    1,
+    3
+   ]
+  },
+  {
+   "sentence": "Our TEACHER smiled at the class.",
+   "word": "TEACHER",
+   "pos": "noun",
+   "grades": [
+    1,
+    3
+   ]
+  },
+  {
+   "sentence": "The choir sang BEAUTIFULLY at the concert.",
+   "word": "BEAUTIFULLY",
+   "pos": "adverb",
+   "grades": [
+    3,
+    5
+   ]
+  },
+  {
+   "sentence": "The CURIOUS kitten sniffed the box.",
+   "word": "CURIOUS",
+   "pos": "adjective",
+   "grades": [
+    3,
+    5
+   ]
+  },
+  {
+   "sentence": "Leaves FLOAT gently down the river.",
+   "word": "FLOAT",
+   "pos": "verb",
+   "grades": [
+    2,
+    4
+   ]
+  },
+  {
+   "sentence": "Her KINDNESS surprised everyone.",
+   "word": "KINDNESS",
+   "pos": "noun",
+   "grades": [
+    4,
+    6
+   ]
+  },
+  {
+   "sentence": "The volunteers worked TIRELESSLY all weekend.",
+   "word": "TIRELESSLY",
+   "pos": "adverb",
+   "grades": [
+    5,
+    7
+   ]
+  },
+  {
+   "sentence": "The scientist ANALYSED the results carefully.",
+   "word": "ANALYSED",
+   "pos": "verb",
+   "grades": [
+    6,
+    8
+   ]
+  },
+  {
+   "sentence": "Their FRIENDSHIP lasted many years.",
+   "word": "FRIENDSHIP",
+   "pos": "noun",
+   "grades": [
+    4,
+    6
+   ]
+  },
+  {
+   "sentence": "The VAST desert stretched to the horizon.",
+   "word": "VAST",
+   "pos": "adjective",
+   "grades": [
+    5,
+    7
+   ]
+  },
+  {
+   "sentence": "She answered the question CONFIDENTLY.",
+   "word": "CONFIDENTLY",
+   "pos": "adverb",
+   "grades": [
+    5,
+    7
+   ]
+  },
+  {
+   "sentence": "The committee will ANNOUNCE the winner tomorrow.",
+   "word": "ANNOUNCE",
+   "pos": "verb",
+   "grades": [
+    5,
+    8
+   ]
+  },
+  {
+   "sentence": "Hope is a powerful MOTIVATOR.",
+   "word": "MOTIVATOR",
+   "pos": "noun",
+   "grades": [
+    7,
+    10
+   ]
+  },
+  {
+   "sentence": "The argument was surprisingly PERSUASIVE.",
+   "word": "PERSUASIVE",
+   "pos": "adjective",
+   "grades": [
+    7,
+    10
+   ]
+  },
+  {
+   "sentence": "He RARELY misses a practice.",
+   "word": "RARELY",
+   "pos": "adverb",
+   "grades": [
+    5,
+    8
+   ]
+  }
+ ],
+ "GRAMMAR_ITEMS": [
+  {
+   "skill": "subject-verb-agreement",
+   "prompt": "Choose the word that completes the sentence: The birds ___ in the tree.",
+   "choices": [
+    "sing",
+    "sings",
+    "singing"
+   ],
+   "answer": "sing",
+   "explanation": "“Birds” is plural, so it takes the plural verb “sing.”",
+   "grades": [
+    1,
+    3
+   ]
+  },
+  {
+   "skill": "subject-verb-agreement",
+   "prompt": "Choose the word that completes the sentence: My sister ___ to school every day.",
+   "choices": [
+    "walk",
+    "walks",
+    "walking"
+   ],
+   "answer": "walks",
+   "explanation": "“My sister” is one person, so the verb takes -s: “walks.”",
+   "grades": [
+    1,
+    3
+   ]
+  },
+  {
+   "skill": "subject-verb-agreement",
+   "prompt": "Choose the correct sentence.",
+   "choices": [
+    "Each of the students has a pencil.",
+    "Each of the students have a pencil."
+   ],
+   "answer": "Each of the students has a pencil.",
+   "explanation": "“Each” is singular, so it takes “has.”",
+   "grades": [
+    5,
+    8
+   ]
+  },
+  {
+   "skill": "subject-verb-agreement",
+   "prompt": "Choose the correct sentence.",
+   "choices": [
+    "Neither the teacher nor the students were late.",
+    "Neither the teacher nor the students was late."
+   ],
+   "answer": "Neither the teacher nor the students were late.",
+   "explanation": "With “neither…nor,” the verb agrees with the nearer subject, “students,” which is plural.",
+   "grades": [
+    7,
+    10
+   ]
+  },
+  {
+   "skill": "punctuation",
+   "prompt": "Which sentence ends with the correct punctuation?",
+   "choices": [
+    "Where is my backpack?",
+    "Where is my backpack.",
+    "Where is my backpack!"
+   ],
+   "answer": "Where is my backpack?",
+   "explanation": "It asks a question, so it ends with a question mark.",
+   "grades": [
+    1,
+    2
+   ]
+  },
+  {
+   "skill": "punctuation",
+   "prompt": "Which sentence uses commas correctly in a list?",
+   "choices": [
+    "I packed apples, bread, and cheese.",
+    "I packed, apples bread and cheese.",
+    "I packed apples bread, and, cheese."
+   ],
+   "answer": "I packed apples, bread, and cheese.",
+   "explanation": "Commas separate the items in a list.",
+   "grades": [
+    2,
+    4
+   ]
+  },
+  {
+   "skill": "punctuation",
+   "prompt": "Which shows that the bike belongs to Sam?",
+   "choices": [
+    "Sam's bike",
+    "Sams bike",
+    "Sams' bike"
+   ],
+   "answer": "Sam's bike",
+   "explanation": "A singular owner takes apostrophe + s: “Sam's.”",
+   "grades": [
+    2,
+    4
+   ]
+  },
+  {
+   "skill": "punctuation",
+   "prompt": "Which shows toys belonging to more than one dog?",
+   "choices": [
+    "the dogs' toys",
+    "the dog's toys",
+    "the dogs toys"
+   ],
+   "answer": "the dogs' toys",
+   "explanation": "For a plural noun ending in -s, add only an apostrophe after the s.",
+   "grades": [
+    4,
+    6
+   ]
+  },
+  {
+   "skill": "punctuation",
+   "prompt": "Which sentence uses quotation marks correctly?",
+   "choices": [
+    "“Let's go,” said Ana.",
+    "“Let's go” said Ana.",
+    "Let's go, “said Ana.”"
+   ],
+   "answer": "“Let's go,” said Ana.",
+   "explanation": "The spoken words and the comma go inside the quotation marks.",
+   "grades": [
+    3,
+    5
+   ]
+  },
+  {
+   "skill": "punctuation",
+   "prompt": "Which sentence uses a semicolon correctly?",
+   "choices": [
+    "It was raining; we stayed inside.",
+    "It was raining; and we stayed inside.",
+    "It was; raining we stayed inside."
+   ],
+   "answer": "It was raining; we stayed inside.",
+   "explanation": "A semicolon joins two complete, related sentences without “and.”",
+   "grades": [
+    7,
+    10
+   ]
+  },
+  {
+   "skill": "capitalization",
+   "prompt": "Which sentence uses capital letters correctly?",
+   "choices": [
+    "We visited Paris in June.",
+    "we visited paris in june.",
+    "We visited paris in June."
+   ],
+   "answer": "We visited Paris in June.",
+   "explanation": "Start the sentence with a capital, and capitalise names of places and months.",
+   "grades": [
+    1,
+    3
+   ]
+  },
+  {
+   "skill": "capitalization",
+   "prompt": "Which sentence uses capital letters correctly?",
+   "choices": [
+    "My friend Omar lives on Maple Street.",
+    "My friend omar lives on maple street.",
+    "my Friend Omar lives on Maple street."
+   ],
+   "answer": "My friend Omar lives on Maple Street.",
+   "explanation": "Names of people and streets are proper nouns, so they are capitalised.",
+   "grades": [
+    2,
+    4
+   ]
+  },
+  {
+   "skill": "verb-tense",
+   "prompt": "Choose the past tense: Yesterday we ___ to the museum.",
+   "choices": [
+    "go",
+    "went",
+    "going"
+   ],
+   "answer": "went",
+   "explanation": "“Yesterday” tells us it happened in the past; the past tense of “go” is “went.”",
+   "grades": [
+    2,
+    4
+   ]
+  },
+  {
+   "skill": "verb-tense",
+   "prompt": "Choose the correct verb: By next year, she ___ her degree.",
+   "choices": [
+    "will have finished",
+    "has finished",
+    "finished"
+   ],
+   "answer": "will have finished",
+   "explanation": "The future perfect shows an action that will be complete by a future time.",
+   "grades": [
+    7,
+    10
+   ]
+  },
+  {
+   "skill": "verb-tense",
+   "prompt": "Choose the past tense: The children ___ the cake before lunch.",
+   "choices": [
+    "eat",
+    "ate",
+    "eaten"
+   ],
+   "answer": "ate",
+   "explanation": "The simple past of “eat” is “ate.” “Eaten” needs a helper like “had.”",
+   "grades": [
+    3,
+    5
+   ]
+  },
+  {
+   "skill": "pronouns",
+   "prompt": "Choose the correct pronoun: Mum and ___ baked cookies.",
+   "choices": [
+    "I",
+    "me",
+    "myself"
+   ],
+   "answer": "I",
+   "explanation": "It is the subject of the sentence. Test it alone: “I baked cookies.”",
+   "grades": [
+    3,
+    5
+   ]
+  },
+  {
+   "skill": "pronouns",
+   "prompt": "Choose the correct pronoun: The coach gave the medals to Lucy and ___.",
+   "choices": [
+    "me",
+    "I",
+    "myself"
+   ],
+   "answer": "me",
+   "explanation": "After “to,” use the object pronoun. Test it alone: “gave the medals to me.”",
+   "grades": [
+    4,
+    6
+   ]
+  },
+  {
+   "skill": "homophones",
+   "prompt": "Choose the correct word: ___ going to the park after school.",
+   "choices": [
+    "They're",
+    "Their",
+    "There"
+   ],
+   "answer": "They're",
+   "explanation": "“They're” means “they are.”",
+   "grades": [
+    3,
+    5
+   ]
+  },
+  {
+   "skill": "homophones",
+   "prompt": "Choose the correct word: The puppy wagged ___ tail.",
+   "choices": [
+    "its",
+    "it's"
+   ],
+   "answer": "its",
+   "explanation": "“Its” shows belonging; “it's” means “it is.”",
+   "grades": [
+    3,
+    5
+   ]
+  },
+  {
+   "skill": "homophones",
+   "prompt": "Choose the correct word: The noise will ___ the baby.",
+   "choices": [
+    "affect",
+    "effect"
+   ],
+   "answer": "affect",
+   "explanation": "“Affect” is usually the verb (to influence); “effect” is usually the noun (a result).",
+   "grades": [
+    6,
+    9
+   ]
+  },
+  {
+   "skill": "homophones",
+   "prompt": "Choose the correct word: I would rather walk ___ take the bus.",
+   "choices": [
+    "than",
+    "then"
+   ],
+   "answer": "than",
+   "explanation": "“Than” compares; “then” is about time.",
+   "grades": [
+    4,
+    6
+   ]
+  },
+  {
+   "skill": "sentence-correction",
+   "prompt": "Which is a complete sentence?",
+   "choices": [
+    "The tall boy with the red hat.",
+    "The tall boy with the red hat laughed.",
+    "Laughing with the red hat."
+   ],
+   "answer": "The tall boy with the red hat laughed.",
+   "explanation": "A complete sentence needs a subject and a verb; “laughed” is the verb.",
+   "grades": [
+    2,
+    4
+   ]
+  },
+  {
+   "skill": "sentence-correction",
+   "prompt": "Which sentence fixes the run-on? “I finished my homework I went outside.”",
+   "choices": [
+    "I finished my homework, so I went outside.",
+    "I finished my homework I, went outside.",
+    "I finished, my homework I went outside."
+   ],
+   "answer": "I finished my homework, so I went outside.",
+   "explanation": "A comma plus the joining word “so” correctly links the two sentences.",
+   "grades": [
+    4,
+    6
+   ]
+  },
+  {
+   "skill": "sentence-correction",
+   "prompt": "Which sentence has no misplaced modifier?",
+   "choices": [
+    "Walking to school, Jade saw a rainbow.",
+    "Walking to school, a rainbow was seen by Jade.",
+    "Jade saw a rainbow, walking to school it was."
+   ],
+   "answer": "Walking to school, Jade saw a rainbow.",
+   "explanation": "The person walking (Jade) comes right after the opening phrase.",
+   "grades": [
+    8,
+    11
+   ]
+  },
+  {
+   "skill": "sentence-correction",
+   "prompt": "Which sentence is written in parallel structure?",
+   "choices": [
+    "She likes hiking, swimming, and reading.",
+    "She likes hiking, swimming, and to read.",
+    "She likes to hike, swimming, and reading."
+   ],
+   "answer": "She likes hiking, swimming, and reading.",
+   "explanation": "All three items use the same -ing form.",
+   "grades": [
+    7,
+    10
+   ]
+  }
+ ],
+ "SPELLING_WORDS": [
+  {
+   "grades": [
+    1,
+    2
+   ],
+   "words": [
+    "friend",
+    "said",
+    "because",
+    "would",
+    "could",
+    "there",
+    "where",
+    "again",
+    "people",
+    "school",
+    "family",
+    "always"
+   ]
+  },
+  {
+   "grades": [
+    3,
+    4
+   ],
+   "words": [
+    "believe",
+    "different",
+    "favourite",
+    "important",
+    "library",
+    "minute",
+    "surprise",
+    "probably",
+    "therefore",
+    "breathe",
+    "special",
+    "answer"
+   ]
+  },
+  {
+   "grades": [
+    5,
+    6
+   ],
+   "words": [
+    "necessary",
+    "separate",
+    "definitely",
+    "environment",
+    "government",
+    "temperature",
+    "restaurant",
+    "embarrass",
+    "rhythm",
+    "guarantee",
+    "possession",
+    "vehicle"
+   ]
+  },
+  {
+   "grades": [
+    7,
+    9
+   ],
+   "words": [
+    "accommodate",
+    "occurrence",
+    "conscientious",
+    "miscellaneous",
+    "privilege",
+    "recommend",
+    "maintenance",
+    "parliament",
+    "questionnaire",
+    "acquaintance",
+    "hierarchy",
+    "colleague"
+   ]
+  }
+ ],
+ "US_UK_SPELLINGS": [
+  [
+   "color",
+   "colour"
+  ],
+  [
+   "favorite",
+   "favourite"
+  ],
+  [
+   "neighbor",
+   "neighbour"
+  ],
+  [
+   "behavior",
+   "behaviour"
+  ],
+  [
+   "honor",
+   "honour"
+  ],
+  [
+   "humor",
+   "humour"
+  ],
+  [
+   "center",
+   "centre"
+  ],
+  [
+   "theater",
+   "theatre"
+  ],
+  [
+   "meter",
+   "metre"
+  ],
+  [
+   "liter",
+   "litre"
+  ],
+  [
+   "organize",
+   "organise"
+  ],
+  [
+   "realize",
+   "realise"
+  ],
+  [
+   "recognize",
+   "recognise"
+  ],
+  [
+   "apologize",
+   "apologise"
+  ],
+  [
+   "analyze",
+   "analyse"
+  ],
+  [
+   "traveled",
+   "travelled"
+  ],
+  [
+   "canceled",
+   "cancelled"
+  ],
+  [
+   "gray",
+   "grey"
+  ],
+  [
+   "defense",
+   "defence"
+  ],
+  [
+   "catalog",
+   "catalogue"
+  ],
+  [
+   "mom",
+   "mum"
+  ],
+  [
+   "math",
+   "maths"
+  ],
+  [
+   "program",
+   "programme"
+  ],
+  [
+   "jewelry",
+   "jewellery"
+  ],
+  [
+   "practice",
+   "practise"
+  ],
+  [
+   "vapor",
+   "vapour"
+  ],
+  [
+   "capitalize",
+   "capitalise"
+  ],
+  [
+   "fiber",
+   "fibre"
+  ]
+ ]
+}
